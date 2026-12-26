@@ -39,7 +39,7 @@ const FR = {
   "Agents extract the information and people approve the result.": "Des agents extraient l'information et les équipes valident le résultat.",
   "AI adoption": "Adoption de l'IA",
   "Promising models never leave the prototype stage.": "Des modèles prometteurs restent au stade du prototype.",
-  "Pipelines, versioning and tests that take them to production.": "Des pipelines, un suivi des versions et des tests pour les mettre en production.",
+  "AI models deployed in production, with tests and a record of every version.": "Des modèles d'IA déployés en production, avec des tests et un historique des versions.",
   "Complex decisions": "Décisions complexes",
   "Experts lack the tools to test their assumptions.": "Les experts n'ont pas d'outil pour tester leurs hypothèses.",
   "Models and simulation software they can use themselves.": "Des modèles et des logiciels de simulation qu'ils utilisent eux-mêmes.",
