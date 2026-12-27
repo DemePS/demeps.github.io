@@ -154,6 +154,7 @@ const FR = {
   "Degrees": "Diplômes",
   "Master's in Applied Mathematics, Data Science, Université Claude Bernard Lyon 1, 2021": "Master Mathématiques appliquées, Data Science, Université Claude Bernard Lyon 1, 2021",
   "Bachelor's in Mathematics, Aix-Marseille University, 2019": "Licence Mathématiques, Aix-Marseille Université, 2019",
+  "Ranked first in my class": "Major de promotion",
   "Languages": "Langues",
   "French (native)": "Français (langue maternelle)",
   "English (C1)": "Anglais (C1)",

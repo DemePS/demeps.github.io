@@ -142,6 +142,8 @@ dd{margin:8px 0 0;max-width:58ch}
 .job li+li{margin-top:8px}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin-top:36px}
 .skills p{color:var(--soft);margin-top:6px}
+.skills p+p{margin-top:14px}
+.skills b{color:var(--ink)}
 .skills h3{font-size:19px}
 
 footer{background:#0a0c0b;color:#f1f5f2}
