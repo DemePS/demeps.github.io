@@ -158,6 +158,7 @@ const FR = {
   "English (C1)": "Anglais (C1)",
   "Hiring a backend engineer to bring AI into your product?": "Vous cherchez un ingénieur backend pour intégrer l'IA à votre produit ?",
   "I'm based in Strasbourg and open to remote work or relocation in the EU. I work in French and English.": "J'habite à Strasbourg, avec possibilité de télétravail ou de mobilité dans l'UE. Je travaille en français et en anglais.",
+  "Email me": "M'envoyer un e-mail",
   "Message me on LinkedIn": "M'écrire sur LinkedIn",
   "Browse my GitHub": "Voir mon GitHub",
 

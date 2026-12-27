@@ -143,6 +143,7 @@ footer{background:#0a0c0b;color:#f1f5f2}
 footer .btn{border-color:var(--mint);color:var(--mint)}
 footer .btn.main{background:var(--mint);color:#0a0c0b}
 footer p{margin-top:16px}
+footer .mail{color:var(--mint);font:600 clamp(18px,2.4vw,24px) "Space Grotesk",Inter,sans-serif}
 footer :focus-visible{outline-color:var(--mint)}
 
 @media(max-width:900px){
