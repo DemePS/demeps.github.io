@@ -147,7 +147,7 @@ const FR = {
   "March to August 2021": "Mars à août 2021",
   "Data Scientist and C++ Developer, LS2N": "Data Scientist et développeur C++, LS2N",
   "Worked on probabilistic graphical models.": "Travail sur des modèles graphiques probabilistes.",
-  "Detected concept drift in AI models: when the data changes and predictions become less reliable.": "Détection de concept drift dans des modèles d'IA : quand les données évoluent et que les prédictions perdent en fiabilité.",
+  "Created concept drift detection algorithms with the team, to spot when changing data makes an AI model less reliable.": "Création, en équipe, d'algorithmes de détection de concept drift, pour repérer quand l'évolution des données rend un modèle d'IA moins fiable.",
   "Worked on algorithms that retrain models on streaming data.": "Travail sur des algorithmes de réapprentissage des modèles sur des données arrivant en flux.",
   "Anomaly detection on massive datasets, with C++, Talend, Linux and Makefile.": "Détection d'anomalies sur des données massives, avec C++, Talend, Linux et Makefile.",
 
