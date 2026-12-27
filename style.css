@@ -139,6 +139,14 @@ dd{margin:8px 0 0;max-width:58ch}
 .skills p{color:var(--soft);margin-top:6px}
 .skills h3{font-size:19px}
 
+/* signature: the integral of dP is 1 */
+#sign{padding-top:0}
+.sign{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(32px,5vw,72px);align-items:center;border-top:1px solid var(--line);padding-top:clamp(36px,4.5vw,60px)}
+.sign svg{width:100%;max-width:360px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sign .int{stroke:light-dark(#1f6b48,#b8f5d0);stroke-width:3.1}
+.sign p{font-size:18px;text-wrap:balance}
+.sign .big{font:700 clamp(21px,2.2vw,26px)/1.3 "Space Grotesk",Inter,sans-serif;margin-bottom:10px}
+
 footer{background:#0a0c0b;color:#f1f5f2}
 footer .btn{border-color:var(--mint);color:var(--mint)}
 footer .btn.main{background:var(--mint);color:#0a0c0b}
@@ -147,7 +155,7 @@ footer .mail{color:var(--mint);font:600 clamp(18px,2.4vw,24px) "Space Grotesk",I
 footer :focus-visible{outline-color:var(--mint)}
 
 @media(max-width:900px){
-  .intro,article,.job,.layers>div,.cases>div{grid-template-columns:minmax(0,1fr)}
+  .intro,article,.sign,.job,.layers>div,.cases>div{grid-template-columns:minmax(0,1fr)}
   .cases .head{display:none}
   .three{grid-template-columns:repeat(2,minmax(0,1fr))}
   .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
