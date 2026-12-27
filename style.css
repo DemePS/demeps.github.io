@@ -67,7 +67,7 @@ figcaption b{display:block;font:700 21px/1.4 "Space Grotesk",Inter,sans-serif}
 .cases h3{font-size:21px}
 .was{color:var(--soft)}
 .is{font:600 20px/1.4 "Space Grotesk",Inter,sans-serif}
-#work{padding-top:0}
+#work,#solved{padding-top:0}
 .try{margin-top:48px;max-width:760px}
 .try h3{margin-bottom:18px}
 .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
