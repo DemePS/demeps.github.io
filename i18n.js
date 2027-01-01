@@ -2,6 +2,7 @@
 // English text. After editing a sentence in index.html or demo.js, update its line here as well:
 // a text with no line here stays in English.
 const FR = {
+  "Experience": "Expérience",
   "I automate your business processes, with or without AI agents.": "J'automatise vos processus métier, avec ou sans agents IA.",
   "I'm a software and AI engineer. I connect AI, your databases and your servers, while protecting your data and your information systems.": "Je suis ingénieur logiciel et IA. Je fais communiquer les IA, vos bases de données et vos serveurs, tout en protégeant vos données et vos systèmes d'information.",
   "What I can do for you": "Ce que je peux faire pour vous",
@@ -12,9 +13,6 @@ const FR = {
   "A clear application screen with a chart and a list of finished tasks": "Un écran d'application clair, avec un graphique et une liste de tâches terminées",
   "The result": "Le résultat",
   "One clear tool that your teams can use every day.": "Un outil clair, que vos équipes utilisent tous les jours.",
-  "My story": "Mon parcours",
-  "I started with mathematics: first in my class for my bachelor's degree, then a master's in applied mathematics. Since then I've worked in research, in health, and in companies that make electronic chips and electrical equipment.": "J'ai commencé par les mathématiques : major de promotion en licence, puis un master de mathématiques appliquées. J'ai ensuite travaillé dans la recherche, dans la santé, et pour des entreprises qui fabriquent des puces électroniques et du matériel électrique.",
-  "The job has always been the same: understand a complicated problem, talk with the people who live with it, then build the tool that makes it simple. Today I do that with AI agents, for companies and in products of my own.": "Le travail est toujours resté le même : comprendre un problème compliqué, parler avec les personnes qui le vivent, puis construire l'outil qui le rend simple. Aujourd'hui, je le fais avec des agents IA, pour des entreprises et dans mes propres produits.",
   "Built an application that assesses the security risks of connected products. An AI agent reads the technical documents and picks out what matters, then a person checks it.": "Construction d'une application qui évalue les risques de sécurité des produits connectés. Un agent IA lit les documents techniques et en retient l'essentiel, puis une personne vérifie.",
   "Built a web application for querying product databases in natural language. Each person only reaches the data they are allowed to see.": "Création d'une application web pour interroger les bases de données produits en langage naturel. Chacun n'accède qu'aux données auxquelles il a droit.",
   "Built an AI agent that works out what a part should cost, to help buyers negotiate. Give it the part's reference: it reads the file, looks up current prices and prepares the detailed calculation.": "Construction d'un agent IA qui calcule ce qu'une pièce devrait coûter, pour aider les acheteurs à négocier. On lui donne la référence de la pièce : il lit le dossier, recherche les prix actuels et prépare le calcul détaillé.",
