@@ -14,3 +14,5 @@ python3 -m http.server 8000
 - `i18n.js`: the French version; add `?lang=fr` or `?lang=en` to a link to choose the language
 - `demo.js`: the scripted approval demo
 - `fonts/`: Inter and Space Grotesk, self-hosted (licences alongside)
+
+After changing the CSS or a script, raise the `?v=` numbers in `index.html`, or returning visitors keep the old file for 10 minutes.

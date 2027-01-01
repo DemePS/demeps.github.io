@@ -105,7 +105,7 @@ const FR = {
   "PyPI releases": "versions sur PyPI",
   "automated tests": "tests automatisés",
   "SeedAgent example": "Exemple SeedAgent",
-  "LearnCode home page, with the headline Save yourself from tutorial hell": "Page d'accueil de LearnCode, avec le titre Save yourself from tutorial hell",
+  "LearnCode home page, with the headline Save yourself from tutorial hell": "Page d'accueil de LearnCode, avec le titre « Échappez à l'enfer des tutoriels »",
   "Python, FastAPI, SQLite, WebSocket, React, TypeScript, pywebview, PyInstaller, Stripe, Cloudflare Workers. Windows and macOS, in French and English.": "Python, FastAPI, SQLite, WebSocket, React, TypeScript, pywebview, PyInstaller, Stripe, Cloudflare Workers. Windows et macOS, en français et en anglais.",
   "Product site": "Site du produit",
   "ComptaIA in French: a journal with date, account number, description, journal, debit, credit and supporting document, filled from four invoices": "ComptaIA : un journal avec date, numéro de compte, libellé, journal, débit, crédit et pièce justificative, rempli à partir de quatre factures",
@@ -210,6 +210,8 @@ const t = text => (lang === "fr" && FR[text]) || text;
     const name = el.hasAttribute("alt") ? "alt" : "aria-label";
     attrs.push([el, name, el.getAttribute(name)]);
   }
+  // Pictures with a French version (data-fr).
+  const pictures = [...document.querySelectorAll("img[data-fr]")].map(img => [img, img.getAttribute("src")]);
   const title = document.title;
   const buttons = document.querySelectorAll(".lang button");
 
@@ -219,6 +221,7 @@ const t = text => (lang === "fr" && FR[text]) || text;
     document.title = t(title);
     for (const [node, english] of texts) node.data = node.data.replace(node.data.trim(), () => t(english));
     for (const [el, name, english] of attrs) el.setAttribute(name, t(english));
+    for (const [img, src] of pictures) img.src = next === "fr" ? img.dataset.fr : src;
     for (const b of buttons) b.setAttribute("aria-pressed", b.value === next);
     document.dispatchEvent(new Event("lang"));
   };
