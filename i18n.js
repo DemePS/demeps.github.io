@@ -2,9 +2,9 @@
 // English text. After editing a sentence in index.html or demo.js, update its line here as well:
 // a text with no line here stays in English.
 const FR = {
-  "I make complicated work simple, with AI agents.": "Je rends simple ce qui est compliqué, avec des agents IA.",
+  "I automate your business processes, with or without AI agents.": "J'automatise vos processus métier, avec ou sans agents IA.",
   "AI makes guesses, and sometimes gets them wrong. I integrate it into software you can trust.": "l'IA fait des suppositions, et parfois elle se trompe. Je l'intègre dans des logiciels auxquels vous pouvez faire confiance.",
-  "I'm an AI and software engineer. I take work that is complicated, slow or repetitive, and turn it into a simple tool. An AI agent prepares, a person decides.": "Je suis ingénieur en logiciels et en intelligence artificielle. Je prends un travail compliqué, lent ou répétitif, et j'en fais un outil simple. Un agent IA prépare, une personne décide.",
+  "I'm a software and AI engineer. I connect AI, your databases and your servers, while protecting your data and your information systems.": "Je suis ingénieur en logiciels et en intelligence artificielle. Je fais communiquer les IA, vos bases de données et vos serveurs, tout en protégeant vos données et vos systèmes d'information.",
   "What I can do for you": "Ce que je peux faire pour vous",
   "Information scattered across files, old tools and tasks done by hand.": "Des informations dispersées entre des fichiers, de vieux outils et des tâches faites à la main.",
   "The AI agent": "L'agent IA",
