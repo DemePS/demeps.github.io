@@ -52,10 +52,6 @@ header a:hover{text-decoration:underline}
 .hero p{font-size:18px}
 .hero .row{margin-top:20px}
 
-/* signature: PS as a probability P and an integral */
-.sign{margin-bottom:14px}
-.sign svg{height:1.25em;width:auto;vertical-align:-.27em;margin-right:.15em;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.sign .int{stroke:light-dark(#1f6b48,#b8f5d0);stroke-width:3.3}
 .story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(20px,3vw,36px)}
 figure{margin:0}
 figure svg text{font-family:Inter,sans-serif}
