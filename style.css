@@ -68,32 +68,10 @@ figcaption b{display:block;font:700 21px/1.4 "Space Grotesk",Inter,sans-serif}
 .cases h3{font-size:21px}
 .was{color:var(--soft)}
 .is{font:600 20px/1.4 "Space Grotesk",Inter,sans-serif}
-#work,#solved,#tech{padding-top:0}
-.try{margin-top:48px;max-width:760px}
-.try h3{margin-bottom:18px}
+#work,#solved,#education,#tech{padding-top:0}
 .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1.5px solid var(--accent);border-radius:8px;font:600 16px Inter,sans-serif;text-decoration:none;color:var(--ink);background:none;cursor:pointer}
 .btn.main{background:var(--accent);color:var(--on-accent)}
-
-/* approval demo */
-.demo{background:var(--sheet);border-radius:14px;box-shadow:0 24px 60px -28px #00000066;overflow:hidden}
-.demo>*{padding:14px 20px}
-.demo .file{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);font-weight:600}
-.demo .file span{color:var(--soft);font-weight:400}
-.demo .scroll{padding:0;overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-th:first-child,td:first-child{padding-left:20px}
-th:last-child,td:last-child{padding-right:20px}
-th{font-weight:600;color:var(--soft);font-size:13.5px}
-.n{text-align:right}
-tr.wait td{color:transparent}
-tr.now td{background:light-dark(#b8f5d066,#b8f5d01f)}
-tr.no td{text-decoration:line-through;color:var(--soft)}
-.ask{min-height:176px;display:flex;flex-direction:column;justify-content:center;gap:14px}
-.ask b{font-weight:600}
-.ask .row{margin:0}
-.demo .note{font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
 
 /* work */
 .lead{color:var(--soft);font-size:18px;margin-top:14px}
@@ -132,8 +110,7 @@ details[open]>summary::before{content:"–"}
 .layers p{max-width:none}
 .layers h3{font-size:21px}
 
-/* harness */
-.mint{background:var(--field)}
+/* skills in the technical section */
 dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px);margin:40px 0 0}
 .three{grid-template-columns:repeat(3,minmax(0,1fr))}
 dt{font:700 21px/1.25 "Space Grotesk",Inter,sans-serif}
@@ -170,10 +147,5 @@ footer :focus-visible{outline-color:var(--mint)}
   header strong{flex:1 1 55%}
   header a{order:2}
   header .in{gap:0 18px}
-  .demo th:first-child,.demo td:first-child{display:none}
-  .demo th:nth-child(2),.demo td:nth-child(2){padding-left:20px}
-  table{font-size:13.5px}
-  th,td{padding-inline:7px}
-  td:nth-child(2){white-space:normal}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

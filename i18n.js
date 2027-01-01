@@ -1,5 +1,5 @@
 // French version. The page is written in English in index.html; each text below replaces the same
-// English text. After editing a sentence in index.html or demo.js, update its line here as well:
+// English text. After editing a sentence in index.html, update its line here as well:
 // a text with no line here stays in English.
 const FR = {
   "Experience": "Expérience",
@@ -57,18 +57,6 @@ const FR = {
   "See it on GitHub": "Voir sur GitHub",
   "Products I've created": "Les produits que j'ai créés",
   "Three very different jobs, one idea: the AI agent does the long part, the person keeps control.": "Trois métiers très différents, une même idée : l'agent IA fait la partie longue, la personne garde la main.",
-  "AI guesses. You need to be sure.": "L'IA devine. Vous, vous devez être sûr.",
-  "These are the four rules I follow so that you can count on the result.": "Voici les quatre règles que je suis pour que vous puissiez compter sur le résultat.",
-  "A person decides": "Une personne décide",
-  "The agent prepares and proposes. By default, nothing important is saved or sent until someone has approved it.": "L'agent prépare et propose. Par défaut, rien d'important n'est enregistré ni envoyé sans l'accord de quelqu'un.",
-  "It asks instead of inventing": "Il demande au lieu d'inventer",
-  "When information is missing, my agents are built to ask for it, not to fill the gap with a guess.": "Quand une information manque, mes agents sont conçus pour la demander, pas pour combler le vide au hasard.",
-  "It stays in its place": "Il reste à sa place",
-  "The agent works only in the folder it is given. Passwords are kept away from it.": "L'agent ne travaille que dans le dossier qu'on lui confie. Les mots de passe sont tenus à l'écart.",
-  "It is tested": "Il est testé",
-  "Hundreds of automatic checks run on my main products before each new version.": "Des centaines de vérifications automatiques passent sur mes principaux produits avant chaque nouvelle version.",
-  "Try it: you're the one who decides": "Essayez : c'est vous qui décidez",
-  "A simulation with sample invoices, based on how ComptaIA works.": "Une simulation avec des factures d'exemple, inspirée de ComptaIA.",
   "48 built-in tools, 15 PyPI releases, 400+ automated tests, memory, retries, human approvals, MCP. Runs on Claude, Azure AI Foundry and DeepSeek.": "48 outils intégrés, 15 versions sur PyPI, plus de 400 tests automatisés, mémoire, reprises sur erreur, validations humaines, MCP. Fonctionne avec Claude, Azure AI Foundry et DeepSeek.",
   "For technical teams: skills and tools": "Pour les équipes techniques : compétences et outils",
   "A role or a project in mind? Let's talk.": "Un poste ou un projet en tête ? Parlons-en.",
@@ -124,13 +112,6 @@ const FR = {
   "Frontend and desktop": "Frontend et desktop",
   "React, TypeScript, JavaScript, Vite, HTML, CSS, pywebview, PyInstaller, Windows and macOS installers": "React, TypeScript, JavaScript, Vite, HTML, CSS, pywebview, PyInstaller, installeurs Windows et macOS",
 
-  "Approval demo": "Démonstration de validation",
-  "Purchase journal": "Journal des achats",
-  "Account": "Compte",
-  "Description": "Libellé",
-  "Debit €": "Débit €",
-  "Credit €": "Crédit €",
-
   "May 2026 to present": "Depuis mai 2026",
   "AI Engineer, Bloomind": "Ingénieur IA, Bloomind",
   "On mission at Hager Group": "En mission chez Hager Group",
@@ -172,23 +153,6 @@ const FR = {
   "Email me": "M'envoyer un e-mail",
   "Message me on LinkedIn": "M'écrire sur LinkedIn",
   "Browse my GitHub": "Voir mon GitHub",
-
-  // Approval demo (demo.js)
-  "Deductible VAT": "TVA déductible",
-  "15-inch laptop": "Ordinateur portable",
-  "312.50": "312,50", "55.51": "55,51", "368.01": "368,01", "1,450.00": "1 450,00",
-  "Row 1, from invoice 2026-09-7781. Account 6061 comes from your chart of accounts.": "Ligne 1, d'après la facture 2026-09-7781. Le compte 6061 vient de votre plan comptable.",
-  "Row 2, the VAT on the same invoice. It goes to its own account.": "Ligne 2, la TVA de la même facture. Elle va dans son propre compte.",
-  "Row 3, the total owed to the supplier. Debit and credit now balance.": "Ligne 3, le total dû au fournisseur. Débit et crédit sont maintenant équilibrés.",
-  "Row 4: should this laptop be a fixed asset or an expense? I won't guess.": "Ligne 4 : cet ordinateur est-il une immobilisation ou une charge ? Je ne vais pas deviner.",
-  "Fixed asset (2183)": "Immobilisation (2183)",
-  "Expense (6063)": "Charge (6063)",
-  "Approve": "Valider",
-  "Reject": "Refuser",
-  "Start again": "Recommencer",
-  "{n} of {total} rows saved": "Lignes enregistrées : {n} sur {total}",
-  "Done. All four rows are saved, and you approved each one.": "Terminé. Les quatre lignes sont enregistrées, et vous avez validé chacune.",
-  "Done. The rejected rows were never saved.": "Terminé. Les lignes refusées n'ont jamais été enregistrées.",
 };
 
 let lang = "en";
@@ -196,7 +160,7 @@ const t = text => (lang === "fr" && FR[text]) || text;
 
 {
   const tidy = s => s.replace(/\s+/g, " ").trim();
-  // Collect the English texts once; demo.js draws its own, so what it fills is left out.
+  // Collect the English texts once.
   const texts = [], attrs = [];
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walk.nextNode()) {
@@ -221,7 +185,6 @@ const t = text => (lang === "fr" && FR[text]) || text;
     for (const [el, name, english] of attrs) el.setAttribute(name, t(english));
     for (const [img, src] of pictures) img.src = next === "fr" ? img.dataset.fr : src;
     for (const b of buttons) b.setAttribute("aria-pressed", b.value === next);
-    document.dispatchEvent(new Event("lang"));
   };
   for (const b of buttons) b.onclick = () => {
     setLang(b.value);
